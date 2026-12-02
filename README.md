@@ -1,2 +1,2 @@
 # SecaTuFruta-FrontEnd
-Propuesta final de solucion para la tienda de frutos secos, incluyendo FrontEnd y BackEnd
+Propuesta final de solucion para la tienda de frutos secos, incluyendo FrontEnd
